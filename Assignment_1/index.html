@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Checkbox (must be first so sibling selectors work) -->
+  <input type="checkbox" id="sidebar-toggle" />
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="left-area">
+      <!-- hamburger toggles sidebar -->
+      <!-- <label for="sidebar-toggle" class="hamburger">☰</label> -->
+      <img src="images/Rlogo.jpg" alt="Restaurant Logo" class="logo">
+    </div>
+
+    <div class="center-area">
+      <h1>My Restaurant</h1>
+    </div>
+
+    <div class="right-area">
+      <div class="social">
+        <a href="#"><img src="images/fb.jpg"    alt="Facebook"></a>
+        <a href="#"><img src="images/twitter.jpg" alt="Twitter"></a>
+        <a href="#"><img src="images/ig.jpg"    alt="Instagram"></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-row">
+    <label for="sidebar-toggle" class="hamburger">☰</label>
+    <nav class="top-menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Menu</a>
+        <a href="#">Contact</a>
+      </nav>
+  </div>
+
+  <!-- Sidebar (off-canvas) -->
+  <aside class="sidebar">
+    <h2>Today's Specials</h2>
+    <ul>
+      <li>🥗 Fresh Green Salad</li>
+      <li>🍝 Pasta Alfredo</li>
+      <li>🍰 Chocolate Lava Cake</li>
+    </ul>
+
+    <h2>Opening Hours</h2>
+    <p>Mon - Fri: 10 AM - 11 PM</p>
+    <p>Sat - Sun: 9 AM - 12 Midnight</p>
+
+    <h2>Contact</h2>
+    <p>📞 +91 98765 43210</p>
+    <p>✉️ info@myrestaurant.com</p>
+  </aside>
+
+  <!-- Overlay (click to close sidebar) -->
+  <label for="sidebar-toggle" class="overlay"></label>
+
+  <!-- Main content -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h2>Welcome to My Restaurant</h2>
+        <p>Delicious food, cozy ambience, and unforgettable taste.</p>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>Starters</h3>
+        <img src="images/starter.jpg" alt="Starters">
+        <p>Kick off your meal with crispy spring rolls, tangy soups and fresh salads — a perfect way to begin your feast.</p>
+      </article>
+
+      <article class="card">
+        <h3>Main Course</h3>
+        <img src="images/maincourse.jpg" alt="Main Course">
+        <p>Enjoy hearty curries, biryanis and continental dishes crafted to satisfy every craving.</p>
+      </article>
+
+      <article class="card">
+        <h3>Desserts</h3>
+        <img src="images/desert.jpg" alt="Desserts">
+        <p>Finish sweetly with cheesecakes, gulab jamun and indulgent chocolate treats.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2025 My Restaurant. All rights reserved.</p>
+      <p>Address: 123 Food Street, Mumbai • Phone: +91 98765 43210 • info@myrestaurant.com</p>
+    </div>
+  </footer>
+
+</body>
+</html>

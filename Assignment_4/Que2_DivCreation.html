@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Div Creation Task</title>
+</head>
+<body>
+ 
+  <div id="container"></div>
+
+  <script>
+    
+    function createDiv(width, height, text) {
+        
+        let newDiv = document.createElement("div");
+
+        
+        newDiv.style.width = width + "px";
+        newDiv.style.height = height + "px";
+
+        
+        newDiv.style.border = "1px solid black";
+        newDiv.style.margin = "5px";
+        newDiv.style.backgroundColor = "lightgray";
+
+        
+        newDiv.textContent = text;
+
+        
+        document.getElementById("container").appendChild(newDiv);
+    }
+
+    
+    Window.createDiv = createDiv;
+
+    createDiv(200, 100, "Hello Intern!");
+    createDiv(150, 80, "Another Box!");
+  </script>
+</body>
+</html>

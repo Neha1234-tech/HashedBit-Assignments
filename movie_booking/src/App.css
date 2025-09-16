@@ -1,0 +1,121 @@
+/* Full page background */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: url("./assets/background.jpg") no-repeat center center/cover;
+  background-attachment: fixed;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+/* Main container */
+.app-container {
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Title */
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+/* Movie grid */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+/* Movie card */
+.movie-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 15px;
+  width: 200px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.movie-card h3 {
+  margin: 10px 0;
+}
+
+.details-btn {
+  display: inline-block;
+  padding: 8px 15px;
+  margin-top: 8px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.details-btn:hover {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+/* Movie Details Page */
+.movie-details {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  text-align: center;
+}
+
+.movie-details img {
+  width: 250px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.movie-details h2 {
+  margin-bottom: 10px;
+}
+
+.movie-details p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+/* Booking Form */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.booking-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.booking-form button {
+  margin-top: 10px;
+}
+

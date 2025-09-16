@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <style>
+    .text-here {
+      font-size: 55px;
+      font-family: sans-serif;
+      color: black;
+      text-decoration: none;
+      font-style: normal;
+      font-weight: normal;
+      line-height: normal;
+      text-align: left;
+      letter-spacing: normal;
+      word-spacing: normal;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="text-here" id="text-container">This is some example text</div>
+
+  <input type="text" id="colorbox" placeholder="Enter color (e.g. red, blue, green)">
+  <button id="colorchange">Change Colour</button>
+
+  <br><br>
+
+  <input type="range" id="fontsize" min="10" max="100" value="55">
+  <br><br>
+
+  <button id="italic" class="stylebt">Italics</button>
+  <button id="underline" class="stylebt">Underline</button>
+  <button id="bold" class="stylebt">Bold</button>
+
+  <br><br>
+
+  <select id="list">
+    <option value="serif">Serif</option>
+    <option value="sans-serif" selected>Sans-Serif</option>
+    <option value="monospace">Monospace</option>
+    <option value="cursive">Cursive</option>
+    <option value="fantasy">Fantasy</option>
+  </select>
+
+  <br><br>
+
+  <button id="getstyle">Get CSS</button>
+
+  <br><br>
+
+  <p id="css-props"></p>
+
+  <script>
+    const text = document.getElementById("text-container");
+
+    // Change color on button click
+    document.getElementById("colorchange").addEventListener("click", () => {
+      const colorValue = document.getElementById("colorbox").value;
+      text.style.color = colorValue;
+    });
+
+    // Change font size on slider
+    document.getElementById("fontsize").addEventListener("input", (e) => {
+      text.style.fontSize = e.target.value + "px";
+    });
+
+    // Toggle Italic
+    document.getElementById("italic").addEventListener("click", () => {
+      text.style.fontStyle = (text.style.fontStyle === "italic") ? "normal" : "italic";
+    });
+
+    // Toggle Underline
+    document.getElementById("underline").addEventListener("click", () => {
+      text.style.textDecoration = (text.style.textDecoration === "underline") ? "none" : "underline";
+    });
+
+    // Toggle Bold
+    document.getElementById("bold").addEventListener("click", () => {
+      text.style.fontWeight = (text.style.fontWeight === "bold") ? "normal" : "bold";
+    });
+
+    // Change font-family on dropdown
+    document.getElementById("list").addEventListener("change", (e) => {
+      text.style.fontFamily = e.target.value;
+    });
+
+    // Get CSS styles
+    document.getElementById("getstyle").addEventListener("click", () => {
+      let cssProps = "";
+
+      cssProps += "color: " + text.style.color + "; ";
+      cssProps += "font-size: " + text.style.fontSize + "; ";
+      cssProps += "font-family: " + text.style.fontFamily + "; ";
+      cssProps += "text-decoration: " + (text.style.textDecoration || "none") + "; ";
+      cssProps += "font-style: " + (text.style.fontStyle || "normal") + "; ";
+      cssProps += "font-weight: " + (text.style.fontWeight || "normal") + "; ";
+
+      document.getElementById("css-props").innerText = cssProps;
+    });
+  </script>
+
+</body>
+</html>
